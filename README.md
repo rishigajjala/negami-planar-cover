@@ -22,6 +22,12 @@ The [alternative verifier](alternative/README.md) reconstructs the disks from in
 
 Either command checks all numerical assertions needed for the proof. Both scripts compile and run in a temporary directory. They use only the [integer table](colors/charges.xz) and the supplied sources. They need no network access or numerical optimizer. Set `CXX` to a compiler executable if necessary.
 
+## Lean proof of the graph obstruction
+
+The [Lean project](formal/README.md) starts with a finite graph and a surjection onto Mathlib's complete multipartite graph with four parts of sizes 1, 2, 2 and 2. The map must induce a bijection on every neighborhood. [The two geometric theorems](formal/real/K1222.lean) exclude continuous plane drawings and continuous injections of the geometric realization. A [standard library version](formal/graph/NoPlanarCover.lean) excludes genus-zero rotations.
+
+The [guide to the proof](formal/PROOF.md) separates the general implications from the numerical evaluations. A full replay uses Lean's native compiler to perform 17 closed tests. The command with `--logic` leaves their conjunction as a hypothesis. The extension from this graph to Negami's conjecture is the published reduction cited in the paper.
+
 ## What to compare
 
 | Quantity | Result |
@@ -48,4 +54,4 @@ python3 -B colors/verify.py --sanitize
 
 The [examples](colors/runs/examples.log) include exact equalities and a closed walk that fails the permutation test. The [supplementary tests](tests/README.md) compare two constructions of the catalog, follow faces in synthetic maps and check the search against examples with known answers. The last two commands require a compiler with the undefined behavior sanitizer.
 
-The [earlier version](earlier/README.md) uses a different table and more local variables. Its files also remain at [revision 5c2c8bf9d28f](https://github.com/rishigajjala/negami-planar-cover/tree/5c2c8bf9d28fb37c86fbf2fe4793c3ab87de274e). Everything needed for the shorter proof is in `colors/` or `alternative/`.
+The [earlier version](earlier/README.md) uses a different table and more local variables. Its files also remain at [revision 5c2c8bf9d28f](https://github.com/rishigajjala/negami-planar-cover/tree/5c2c8bf9d28fb37c86fbf2fe4793c3ab87de274e). The two C++ checks use `colors/` and `alternative/`. The Lean replay uses `formal/` and two inputs in `colors/`.

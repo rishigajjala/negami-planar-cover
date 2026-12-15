@@ -1,0 +1,101 @@
+Checking graph/NoPlanarCover
+'Negami.no_planar_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ assignmentsVerified._native.native_decide.ax_1_1,
+ blocksVerified._native.native_decide.ax_1_1,
+ compatibleVerified._native.native_decide.ax_1_1,
+ coverageVerified._native.native_decide.ax_1_1,
+ nodesVerified._native.native_decide.ax_1_1,
+ paymentsVerified._native.native_decide.ax_1_1,
+ reverseVerified._native.native_decide.ax_1_1,
+ rootsVerified._native.native_decide.ax_1_1,
+ localVerified._native.native_decide.ax_1_1,
+ stripVerified._native.native_decide.ax_1_1,
+ Fast.bare_data._native.native_decide.ax_1_1,
+ Fast.local_data._native.native_decide.ax_1_1,
+ Fast.many_data._native.native_decide.ax_1_1,
+ Fast.one_data._native.native_decide.ax_1_1,
+ Fast.rim_data._native.native_decide.ax_1_1,
+ Fast.three_data._native.native_decide.ax_1_1,
+ Fast.two_data._native.native_decide.ax_1_1]
+Checking real/NoDrawing
+'Negami.Plane.no_planar_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Concrete.assignmentsVerified._native.native_decide.ax_1_1,
+ Concrete.blocksVerified._native.native_decide.ax_1_1,
+ Concrete.compatibleVerified._native.native_decide.ax_1_1,
+ Concrete.coverageVerified._native.native_decide.ax_1_1,
+ Concrete.nodesVerified._native.native_decide.ax_1_1,
+ Concrete.paymentsVerified._native.native_decide.ax_1_1,
+ Concrete.reverseVerified._native.native_decide.ax_1_1,
+ Concrete.rootsVerified._native.native_decide.ax_1_1,
+ Physical.localVerified._native.native_decide.ax_1_1,
+ Physical.stripVerified._native.native_decide.ax_1_1,
+ Weights.Fast.bare_data._native.native_decide.ax_1_1,
+ Weights.Fast.local_data._native.native_decide.ax_1_1,
+ Weights.Fast.many_data._native.native_decide.ax_1_1,
+ Weights.Fast.one_data._native.native_decide.ax_1_1,
+ Weights.Fast.rim_data._native.native_decide.ax_1_1,
+ Weights.Fast.three_data._native.native_decide.ax_1_1,
+ Weights.Fast.two_data._native.native_decide.ax_1_1]
+Checking real/K1222
+'Negami.Plane.no_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Concrete.assignmentsVerified._native.native_decide.ax_1_1,
+ Concrete.blocksVerified._native.native_decide.ax_1_1,
+ Concrete.compatibleVerified._native.native_decide.ax_1_1,
+ Concrete.coverageVerified._native.native_decide.ax_1_1,
+ Concrete.nodesVerified._native.native_decide.ax_1_1,
+ Concrete.paymentsVerified._native.native_decide.ax_1_1,
+ Concrete.reverseVerified._native.native_decide.ax_1_1,
+ Concrete.rootsVerified._native.native_decide.ax_1_1,
+ Physical.localVerified._native.native_decide.ax_1_1,
+ Physical.stripVerified._native.native_decide.ax_1_1,
+ Weights.Fast.bare_data._native.native_decide.ax_1_1,
+ Weights.Fast.local_data._native.native_decide.ax_1_1,
+ Weights.Fast.many_data._native.native_decide.ax_1_1,
+ Weights.Fast.one_data._native.native_decide.ax_1_1,
+ Weights.Fast.rim_data._native.native_decide.ax_1_1,
+ Weights.Fast.three_data._native.native_decide.ax_1_1,
+ Weights.Fast.two_data._native.native_decide.ax_1_1]
+Checking graph/AuditFull
+Negami.Physical.localVerified._native.native_decide.ax_1_1 checks localComplete = true
+Negami.Physical.stripVerified._native.native_decide.ax_1_1 checks stripComplete = true
+Negami.Concrete.compatibleVerified._native.native_decide.ax_1_1 checks compatibleCheck = true
+Negami.Concrete.reverseVerified._native.native_decide.ax_1_1 checks reverseCheck = true
+Negami.Concrete.blocksVerified._native.native_decide.ax_1_1 checks blockCheck = true
+Negami.Concrete.rootsVerified._native.native_decide.ax_1_1 checks rootCheck = true
+Negami.Concrete.assignmentsVerified._native.native_decide.ax_1_1 checks assignmentCheck = true
+Negami.Concrete.paymentsVerified._native.native_decide.ax_1_1 checks paymentCheck = true
+Negami.Concrete.coverageVerified._native.native_decide.ax_1_1 checks Weights.Local.coverage T
+    (Weights.Local.seeds B T) =
+  true
+Negami.Concrete.nodesVerified._native.native_decide.ax_1_1 checks Weights.Local.verify B T (Weights.Local.seeds B T) =
+  true
+Negami.Weights.Fast.local_data._native.native_decide.ax_1_1 checks (indexCheck && localCheck T B) = true
+Negami.Weights.Fast.rim_data._native.native_decide.ax_1_1 checks mode codes slots T B
+    (Test.plain Words.Ordinary.Mode.rim) =
+  true
+Negami.Weights.Fast.bare_data._native.native_decide.ax_1_1 checks mode codes slots T B
+    (Test.plain Words.Ordinary.Mode.bare) =
+  true
+Negami.Weights.Fast.one_data._native.native_decide.ax_1_1 checks mode codes slots T B
+    (Test.plain (Words.Ordinary.Mode.one 1)) =
+  true
+Negami.Weights.Fast.two_data._native.native_decide.ax_1_1 checks mode codes slots T B
+    (Test.plain (Words.Ordinary.Mode.one 2)) =
+  true
+Negami.Weights.Fast.three_data._native.native_decide.ax_1_1 checks mode codes slots T B
+    (Test.plain (Words.Ordinary.Mode.one 3)) =
+  true
+Negami.Weights.Fast.many_data._native.native_decide.ax_1_1 checks mode codes slots T B Test.many = true
+Negami.verified verified with exactly 17 checked evaluation dependencies.
+Negami.cover_euler_bound verified with exactly 17 checked evaluation dependencies.
+Negami.no_planar_cover verified with exactly 17 checked evaluation dependencies.
+Checking real/AuditPlane
+Negami.Plane.no_planar_cover uses exactly the same 17 numerical evaluations.
+Negami.Plane.no_curve_cover uses exactly the same 17 numerical evaluations.
+Negami.Plane.no_embedding uses exactly the same 17 numerical evaluations.

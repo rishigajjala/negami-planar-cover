@@ -1,0 +1,27 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Running leanexport, executable SHA-256 f636fac376b5e32381aa32aa90e4a51e4092176b2a9ad28bc7d7c74d61237897
+Completed leanexport in 4.9s
+{'exporter': {'name': 'lean4export', 'version': '3.1.0'}, 'format': {'version': '3.1.0'}, 'lean': {'githash': '611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9', 'version': '4.36.0'}}
+Exported theorem Negami.no_cover_of_checks
+Export has 1361310 records, 109182669 bytes
+Export SHA-256 042d046859007780dd2a2a6de05e586df80501eacfd64d502378660a7c8a5867
+Catalog SHA-256 8b2b022647a80e82ef2845c192e6968164a64b33911bede53febcf7f19a349aa
+Decoded table SHA-256 8d3bf4d91d878fb3a90a2e4ba4f587edc480a75c3dd740c87690ee4b1963217b
+Export axioms ['propext', 'Classical.choice', 'Quot.sound']
+Running nanoda_bin, executable SHA-256 85daddc584afe0d8fa28e18d4c566219bc3c8ddd8b0d43b90285a8f5b35faf2c
+theorem Negami.no_cover_of_checks (ok : Eq Negami.Concrete.allChecks Bool.true) :
+  Not (Negami.Graph.HasPlanarCover Negami.K1222) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+Checked 9937 declarations with no errors
+Completed nanoda_bin in 7.0s
+Running leanchecker-paranoid, executable SHA-256 668a0fbbd98996db5b1ef210386baf2304ad37562893625e105810e531b5c481
+Lean default kernel accepts the solution
+Completed leanchecker-paranoid in 25.4s
+Requested rechecks passed. The numerical verification remains a hypothesis here.
