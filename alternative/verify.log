@@ -1,0 +1,44 @@
+Uncompressed table SHA-256 8d3bf4d91d878fb3a90a2e4ba4f587edc480a75c3dd740c87690ee4b1963217b
+1245 rooted disks, 150 distinct actions including link changes.
+Variable rooted corners 144
+841392 compatible directed links over 7 first ports.
+25069 blocks, 35230 colors, 926880 selectors.
+2912340 corner weights, 1086557 link payments.
+Maximum link excess 0, 1086557 tight directed color pairs.
+70460 vertices, 3998897 arcs in the alternating graph.
+346 successor orbits.
+Degree 3, 5825661 assignments, maximum budget excess 0, 31173 tight.
+Degree 4, 2343210493 assignments, maximum budget excess 0, 100742 tight.
+Mode 0 begins with 703 possible starts.
+Mode 0 initial distances ready.
+Mode 0 retained 5878 pre-layer arcs.
+Mode 0 initial graph: 878 vertices, 5878 arcs, 25 pairs.
+Mode 0 completed: 25 leaves, 32136 path prefixes, 0 identity returns, no violations.
+Mode 1 begins with 4502 possible starts.
+Mode 1 initial distances ready.
+Mode 1 retained 1100443 pre-layer arcs.
+Mode 1 initial graph: 50497 vertices, 1100443 arcs, 3034 pairs.
+Mode 1 completed: 3006 leaves, 93884303 path prefixes, 0 identity returns, no violations.
+Mode 2 begins with 11333 possible starts.
+Mode 2 initial distances ready.
+Mode 2 retained 6011089 pre-layer arcs.
+Mode 2 initial graph: 556848 vertices, 6011089 arcs, 8406 pairs.
+Mode 2 completed: 6308 leaves, 82678952 path prefixes, 0 identity returns, no violations.
+Mode 3 begins with 6035 possible starts.
+Mode 3 initial distances ready.
+Mode 3 retained 7480793 pre-layer arcs.
+Mode 3 initial graph: 609232 vertices, 7480793 arcs, 5826 pairs.
+Mode 3 completed: 5395 leaves, 198573683 path prefixes, 0 identity returns, no violations.
+Mode 4 begins with 3838 possible starts.
+Mode 4 initial distances ready.
+Mode 4 retained 3091803 pre-layer arcs.
+Mode 4 initial graph: 233824 vertices, 3091803 arcs, 3654 pairs.
+Mode 4 completed: 3590 leaves, 115886188 path prefixes, 0 identity returns, no violations.
+Mode 5 begins with 51961 possible starts.
+Segment arrival bounds ready.
+Segment departure bounds ready.
+Mode 5 initial distances ready.
+Mode 5 retained 9897519 pre-layer arcs.
+Mode 5 initial graph: 569549 vertices, 19795038 arcs, 34793 pairs.
+Mode 5 completed: 10854 leaves, 353154515 path prefixes, 1515007 identity returns, no violations.
+All link, node and face inequalities verified.

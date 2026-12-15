@@ -1,52 +1,51 @@
 # Negami's planar cover conjecture
 
-This repository contains the integer certificate and verification programs for the computer-assisted proof by Rishikesh Gajjala. The mathematical argument reduces the question for all finite covers to inequalities on a finite list of disks and a weighted graph of possible face boundaries. The programs check these inequalities. They use no bound on the number of sheets.
+This repository contains the integer certificate for Rishikesh Gajjala's proposed computer-assisted proof. The manuscript rules out a finite planar cover of the octahedron with an additional universal vertex. It reduces the argument for every number of sheets to bounds at the links, nodes and bounded faces of a plane map.
 
-## Reproduce the computation
+## Verify the calculation
 
-Use Python 3.9 or later with the standard `lzma` module and a C++20 compiler, on a little-endian machine with a 32-bit C++ `int`. Allow several gigabytes of free memory. From the repository root run either command.
-
-```sh
-python3 -B referee/independent/reproduce.py
-```
-
-This [implementation](referee/independent/README.md) reconstructs the geometry directly, maximizes the node sums over pairs of paths and checks all six face cases. Expect exit status zero and a final line ending in `All local bounds and all six face modes verified.` The [recorded run](referee/independent/paper-order.log) took about two minutes.
+Use a little-endian machine with a C++20 compiler, 32-bit C++ `int` and Python 3.9 or later with the standard `lzma` module. Allow a few gigabytes of memory and several minutes per run. From this directory run
 
 ```sh
-python3 -B proof/verify.py --brute
+python3 -B colors/verify.py
 ```
 
-This [implementation](proof/README.md) constructs the geometry with Python, evaluates every node assignment separately and checks all six face cases. Expect exit status zero and a final line beginning `All inequalities verified.` The [recorded run](proof/runs/first-standalone.log) took about six minutes.
+The [primary verifier](colors/verify.py) reconstructs the catalog, verifies the three SHA-256 digests, checks the local inequalities and runs the three face tests described in the manuscript. It returns zero on success and reports `All inequalities verified.` Compare the [output](colors/runs/replay.log) apart from the times.
 
-Each command checks the same [integer table](proof/charges.xz) in full, compiles in a temporary directory and requires no network access. Run the programs in succession for a cross-check. Set `CXX` to a compiler executable if necessary. Both implementations were developed during the same AI-assisted research project. Their agreement is a check on the calculation. The mathematical reduction from covers to these tests also needs review.
+For a separate check, run
+
+```sh
+python3 -B alternative/verify.py
+```
+
+The [alternative verifier](alternative/README.md) reconstructs the disks from incidences, explicitly sums every assignment at every node and splits the face tests into six cases. It returns zero on success and reports `All link, node and face inequalities verified.` See its [recorded run](alternative/verify.log).
+
+Either command checks all numerical assertions needed for the proof. Both scripts compile and run in a temporary directory. They use only the [integer table](colors/charges.xz) and the supplied sources. They need no network access or numerical optimizer. Set `CXX` to a compiler executable if necessary.
 
 ## What to compare
 
 | Quantity | Result |
 | --- | ---: |
-| Rooted disk types | 1,245 |
-| Compatible directed link records | 841,392 |
-| Local assignments at nodes | 40,382,557,016 |
-| Distinct four-index tests at links | 23,747,955 |
-| Returns below the bound with identity permutation, no apex or one apex | 0 |
-| Such returns with two chosen intervals | 34,566,456 |
-| Of these, returns with equal axis sums | 3,024,502 |
-| Of these, returns passing the ordered pair test | **0** |
+| Rooted types of disks | 1,245 |
+| Directed link records | 841,392 |
+| Lists of colors | 25,069 |
+| Colors | 35,230 |
+| Link inequalities with specified colors | 1,086,557 |
+| Node assignments including strip parameters | 2,349,036,154 |
+| Node assignments over budget | **0** |
+| Returns below the threshold with identity permutation for zero or one apex | **0** |
+| Returns below the threshold passing the two-interval and count tests with identity permutation | **0** |
 
-The [verification guide](VERIFICATION.md) specifies the data format, traversal order, arithmetic bounds and small examples. The two implementations use different numbering for the same six cases. The optional order in the independent program can change the number of intermediate states visited.
+The [verification guide](VERIFICATION.md) specifies the ordering, data format, proof of the pruning rules, bounds on integer arithmetic and examples. The two programs share the same mathematical argument and were developed in the same AI-assisted project. Both check the finite inequalities. The geometric reduction from a cover to the plane map requires separate mathematical review.
 
-## Additional tests
-
-The following commands check the equality and permutation examples, the geometric catalog, and the word tests. The [last program](shortproof/EXTRA.md) also repeats the search in reverse.
+## Additional checks
 
 ```sh
-python3 -B referee/check_equalities.py
-python3 -B referee/check_frame.py
-python3 -B referee/check_disks.py
-python3 -B redteam/geometry_checks/check.py
-python3 -B referee/independent/reproduce.py --independent-order
-python3 -B shortproof/replay.py
+python3 -B colors/examples.py
+python3 -B tests/check.py
+python3 -B colors/verify.py --sanitize
 ```
 
-The two main commands verify the complete list of numerical assertions without these additional tests. The numerical optimization used to find the certificate is unnecessary for verification.
+The [examples](colors/runs/examples.log) include exact equalities and a closed walk that fails the permutation test. The [supplementary tests](tests/README.md) compare two constructions of the catalog, follow faces in synthetic maps and check the search against examples with known answers. The last two commands require a compiler with the undefined behavior sanitizer.
 
+The [earlier version](earlier/README.md) uses a different table and more local variables. Its files also remain at [revision 5c2c8bf9d28f](https://github.com/rishigajjala/negami-planar-cover/tree/5c2c8bf9d28fb37c86fbf2fe4793c3ab87de274e). Everything needed for the shorter proof is in `colors/` or `alternative/`.

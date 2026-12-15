@@ -1,0 +1,31 @@
+8b2b022647a80e82ef2845c192e6968164a64b33911bede53febcf7f19a349aa catalog.txt
+6229dceaee623a01264bbe604ce9ac05bee187ceecb802c10047b0bf802c794d charges.xz
+8d3bf4d91d878fb3a90a2e4ba4f587edc480a75c3dd740c87690ee4b1963217b charges
+Physical variants checked 5238
+Nontrivial period comparisons 8064
+Roots by kind {-2: 81, -1: 27, 0: 30, 1: 27, 2: 72, 3: 144, 4: 144, 5: 144, 6: 144, 7: 144, 8: 144, 9: 144}
+All 1245 serialized rows agree exactly.
+Agreed on 703104 original darts.
+38784 disks, 175776 original sites, 135552 port occurrences
+1245 distinct rooted types used
+empty words 1296
+internal darts 444240
+internal faces 146784
+links 67776
+loops dd 2496
+loops ss 2112
+marks 175776
+repeated disk faces 1019
+surviving darts 258864
+surviving faces 3904
+All original darts accounted for. All traces agree.
+actions 2061 rows 395712 updates 296784 empty cache records 524288
+rooted disks 1245, directed links 841392, blocks 25069, pairs 926880, colors 35230
+angle arcs 1574390 (2912340 prices), link arcs 1086557, D 1610612736, minimum angle 89478486
+All 74401200 potential triples tested, 841392 accepted
+Extracted five tight examples and one nonidentity example. Every one-unit corner perturbation detected.
+retain predicates 131071
+Mode 0: 116 witnesses caught, 104 controls rejected
+Mode 1: 128 witnesses caught, 103 controls rejected
+Mode 2: 237 witnesses caught, 282 controls rejected
+All supplementary tests passed.
