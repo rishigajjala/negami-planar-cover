@@ -1,0 +1,10 @@
+*.xz binary
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.inc text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.lean text eol=lf
+*.log text eol=lf
+

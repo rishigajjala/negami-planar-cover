@@ -1,0 +1,39 @@
+8b2b022647a80e82ef2845c192e6968164a64b33911bede53febcf7f19a349aa catalog.txt
+0c38b97db2bc624dc3371583c1413059510086623c3b8b79edc3e64ea5531f2b charges.xz
+ca00421f44f8b90134745d67b4364037afa7238e606ab1accca0130aa2740e4f charges.bin
+catalog 1245 transfers 841392 states 98316 corners 7512848 bank corners 1180258 denominator 1610612736
+port pairs 35683 rectangles 23747955 max excess 0
+oriented node types 346 star assignments 40382557016 explicit sums 40382557016
+split graph 138633 + 138633 vertices, 9058688 arcs
+all corners at least 89478486, transfers nonnegative
+mode -1, masked graph 964 vertices, 3953 arcs, 31 root pairs, t=107.122
+leaves 31, visits 13180, t=107.152
+mode 0, masked graph 124307 vertices, 1664828 arcs, 10161 root pairs, t=109.589
+leaves 10107, visits 63828219, t=120.438
+mode 1, masked graph 959371 vertices, 8251466 arcs, 34723 root pairs, t=135.935
+leaves 19345, visits 21519485, t=156.921
+mode 2, masked graph 1204709 vertices, 10744958 arcs, 24217 root pairs, t=174.609
+leaves 20713, visits 115234175, t=247.784
+mode 3, masked graph 548713 vertices, 5439942 arcs, 16165 root pairs, t=261.013
+leaves 15568, visits 102296203, t=298.282
+mode 4, masked graph 1315260 vertices, 24421598 arcs, 164648 root pairs, t=328.923
+leaves 22612, visits 357470595, identity returns 34566456, balanced axes 3024502, t=370.301
+All inequalities verified. Seconds 370.302
+      376.18 real       372.34 user         1.44 sys
+          2405924864  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              368749  page reclaims
+                 523  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 228  voluntary context switches
+               38619  involuntary context switches
+          6963904589  instructions retired
+          3403651237  cycles elapsed
+           137527800  peak memory footprint

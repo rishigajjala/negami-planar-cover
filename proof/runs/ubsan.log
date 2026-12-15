@@ -1,0 +1,36 @@
+catalog 1245 transfers 841392 states 98316 corners 7512848 bank corners 1180258 denominator 1610612736
+port pairs 35683 rectangles 23747955 max excess 0
+oriented node types 346 star assignments 40382557016 explicit sums 1219982096
+split graph 138633 + 138633 vertices, 9058688 arcs
+all corners at least 89478486, transfers nonnegative
+mode -1, masked graph 964 vertices, 3953 arcs, 31 root pairs, t=59.1932
+leaves 31, visits 13180, t=59.2219
+mode 0, masked graph 124307 vertices, 1664828 arcs, 10161 root pairs, t=62.347
+leaves 10107, visits 63828219, t=80.1874
+mode 1, masked graph 959371 vertices, 8251466 arcs, 34723 root pairs, t=103.545
+leaves 19345, visits 21519485, t=143.232
+mode 2, masked graph 1204709 vertices, 10744958 arcs, 24217 root pairs, t=164.858
+leaves 20713, visits 115234175, t=283.63
+mode 3, masked graph 548713 vertices, 5439942 arcs, 16165 root pairs, t=300.894
+leaves 15568, visits 102296203, t=354.479
+mode 4, masked graph 1315260 vertices, 24421598 arcs, 164648 root pairs, t=401.585
+leaves 22612, visits 357470595, identity returns 34566456, balanced axes 3024502, t=480.228
+All inequalities verified. Seconds 480.234
+      480.90 real       478.95 user         0.98 sys
+          2506637312  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              358273  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+               16575  involuntary context switches
+       4778162458153  instructions retired
+       1602852727468  cycles elapsed
+          2562378200  peak memory footprint

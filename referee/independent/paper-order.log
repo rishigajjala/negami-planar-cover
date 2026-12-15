@@ -1,0 +1,46 @@
+Compressed table SHA-256 0c38b97db2bc624dc3371583c1413059510086623c3b8b79edc3e64ea5531f2b
+Decompressed 93009062 bytes.
+[0 ms] Manuscript order, all layer copies.
+[7 ms] 1245 rooted disks, 150 distinct actions including link changes.
+[7 ms] Variable rooted corners 144
+[77 ms] 841392 compatible directed links over 7 first ports.
+[77 ms] 98316 states, 7512848 angles, 1180258 variable.
+[104 ms] Payments decoded. F has 451726 entries, G has 511046. All opposite fees cancel.
+[304 ms] 35683 pairs of token lists, 23747955 quadruples. Maximum link excess 0.
+[4357 ms] 346 disk orbits, 40382557016 assignments via 63637875 token pairs. Maximum budget excess 0.
+[4470 ms] 277266 walk vertices, 9058688 base arcs. Potentials in 3 passes.
+[4584 ms] 14959978 individual prices, 14959978 below threshold.
+[4586 ms] Mode 0 begins with 1460 possible starts.
+[4714 ms] Mode 0 initial distances ready.
+[4738 ms] Mode 0 retained 3953 pre-layer arcs.
+[4745 ms] Mode 0 initial graph: 964 vertices, 3953 arcs, 31 pairs.
+[4746 ms] Mode 0 completed: 31 leaves, 13215 path prefixes, 0 identity returns, 0 balanced, 0 through both tests.
+[4747 ms] Mode 1 begins with 18496 possible starts.
+[5007 ms] Mode 1 initial distances ready.
+[5044 ms] Mode 1 retained 1664828 pre-layer arcs.
+[5060 ms] Mode 1 initial graph: 124307 vertices, 1664828 arcs, 10161 pairs.
+[9682 ms] Mode 1 completed: 10107 leaves, 63898104 path prefixes, 0 identity returns, 0 balanced, 0 through both tests.
+[9682 ms] Mode 2 begins with 44238 possible starts.
+[11806 ms] Mode 2 initial distances ready.
+[12081 ms] Mode 2 retained 8251466 pre-layer arcs.
+[12185 ms] Mode 2 initial graph: 959371 vertices, 8251466 arcs, 34723 pairs.
+[22176 ms] Mode 2 completed: 19345 leaves, 20761522 path prefixes, 0 identity returns, 0 balanced, 0 through both tests.
+[22176 ms] Mode 3 begins with 24980 possible starts.
+[24894 ms] Mode 3 initial distances ready.
+[25219 ms] Mode 3 retained 10744958 pre-layer arcs.
+[25314 ms] Mode 3 initial graph: 1204709 vertices, 10744958 arcs, 24217 pairs.
+[60378 ms] Mode 3 completed: 20713 leaves, 113017510 path prefixes, 0 identity returns, 0 balanced, 0 through both tests.
+[60378 ms] Mode 4 begins with 16616 possible starts.
+[62592 ms] Mode 4 initial distances ready.
+[62736 ms] Mode 4 retained 5439942 pre-layer arcs.
+[62784 ms] Mode 4 initial graph: 548713 vertices, 5439942 arcs, 16165 pairs.
+[77968 ms] Mode 4 completed: 15568 leaves, 102199679 path prefixes, 0 identity returns, 0 balanced, 0 through both tests.
+[77987 ms] Mode 5 begins with 220779 possible starts.
+[79925 ms] Segment arrival bounds ready.
+[82054 ms] Segment departure bounds ready.
+[85484 ms] Mode 5 initial distances ready.
+[85881 ms] Mode 5 retained 12210799 pre-layer arcs.
+[85919 ms] Incident layer copies 354309, 438420, 164648.
+[86170 ms] Mode 5 initial graph: 1315260 vertices, 24421598 arcs, 164648 pairs.
+[96346 ms] Mode 5 completed: 22612 leaves, 357470595 path prefixes, 34566456 identity returns, 3024502 balanced, 0 through both tests.
+[96346 ms] All local bounds and all six face modes verified.
